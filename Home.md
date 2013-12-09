@@ -1,1 +1,1 @@
-Welcome to the LDR-Importer wiki!
+Welcome to the **LDR Importer** wiki!
