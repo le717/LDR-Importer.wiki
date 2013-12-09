@@ -1,4 +1,4 @@
 Welcome to the **LDR Importer** wiki!
 
-### Pages
+### Pages ###
 * [Developer Area](Developer-Area)
