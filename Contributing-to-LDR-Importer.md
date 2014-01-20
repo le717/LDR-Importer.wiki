@@ -1,4 +1,4 @@
-So, you wan to to help out with the development of **LDR Importer**? First off, thank you for your interest!
+So, you want to to help out with the development of **LDR Importer**? First off, thank you for your interest!
 Before you begin though, you need to read some simple guidelines to help make **LDR Importer** the best it can be!
 
 ## Getting Started ##
@@ -23,7 +23,7 @@ More documentation on that can be found on the [**Travis CI Builder**](https://g
 It a single line string is more than 79 characters and does not need to be on a second line, use `str.format()` to keep it on one line and wrap the extended string on the next physical line.
 It is better than the [% operator](http://docs.python.org/3/tutorial/inputoutput.html#old-string-formatting),
 and using `+` (plus) signs is just bad practice. ;)
-* Always trim whitespace from the end of lines, blank lines.
+* Always trim white space from the end of lines and blank lines.
 * Please try to document your code as much as possible. It is understood you may not have the time to and others might need to do it,
 but if you do have the time do document, go right ahead and do it and perhaps whatever else may need it!
 
