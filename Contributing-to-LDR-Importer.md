@@ -1,8 +1,6 @@
 So, you wan to to help out with the development of **LDR Importer**? First off, thank you for your interest!
 Before you begin though, you need to read some simple guidelines to help make **LDR Importer** the best it can be!
 
-* [Getting Started](#getting-started)
-
 ## Getting Started ##
 
 * Start by forking the repository by clicking ![the Fork button](http://i81.servimg.com/u/f81/16/33/06/11/forkme12.png)
