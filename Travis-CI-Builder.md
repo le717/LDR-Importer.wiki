@@ -15,11 +15,12 @@ As said already, these tests are run to help ensure LDR Importer's syntax is cor
 
 ## Responding to Results ##
 
-Travis CI is built to treat all non-zero (`0`)
+Travis CI is built to treat all non-zero (`0`) exit codes as errors. Thus is Flake8 finds an error, Travis says the build has failed although the script may actually work.
 
 Now you may be wondering 
 
 > "How should I respond to the test results? Do I need to attempt to fix all errors before I stop coding?"
+The answer is always almost "No".
 
 
 
