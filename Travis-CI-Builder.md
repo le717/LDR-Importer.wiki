@@ -25,7 +25,7 @@ The answer is always almost "No". Obviously you should use your own judgement he
 
 * **Syntax error**: These should always be fixed.
 * **Inefficient coding**: Should normally be fixed, but others may catch it and correct it when they push a commit.
-* **PEP 8 violations**: These can be fixed at a later time or by others. Some may be hard or possible to fix, or the violation may be intentional to improve readability. In that case, add an inline comment of `# noqa` to direct Flae8 to ignore that line.
+* **PEP 8 violations**: These can be fixed at a later time or by others. Some may be hard or possible to fix, or the violation may be intentional to improve readability. In that case, add an inline comment of `# noqa` to direct Flake8 to ignore that line.
 * **Cyclomatic complexity level**: This error is thrown if the score is above ten (10), the highest recommend score before the function is considered too complex. These should be considered by the team as possible (if feasible) areas of improvements later down the road.
 
 
