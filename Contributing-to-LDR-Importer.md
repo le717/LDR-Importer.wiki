@@ -6,7 +6,7 @@ Before you begin though, you need to read some simple guidelines to help make **
 1. Start by forking the repository by clicking ![the Fork button.](http://i81.servimg.com/u/f81/16/33/06/11/forkme12.png)
 2. Clone the script onto your computer by running ```git clone https://github.com/yourusername/LDR-Importer.git``` or if you are using a GUI client, however you clone repositories.
 3. Read up on the code and project layout and guidelines below.
-4. Edit away! A list of stuff to do are filed in project [Issues.](https://github.com/le717/LDR-Importer/issues). 
+4. Edit away! A list of stuff to do are filed in project [Issues](https://github.com/le717/LDR-Importer/issues). 
 Make a new branch off the branch you want to merge into and commit to it. This way, there will be fewer merge conflicts when you submit a pull request.
 5. Once you finish your work, submit a [pull request](https://github.com/le717/LDR-Importer/pulls) by clicking ![the Pull Request button.](http://i81.servimg.com/u/f81/16/33/06/11/pullre10.png)
 6. If everything checks out, your changes will be merged! :D
