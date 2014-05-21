@@ -13,3 +13,4 @@ _This document will not be finalized until the release of v1.2.0_
 * "LDR-Importer 1.1.5 is five times slower" (#61, #73)
 * Add support for [LSynth](http://lsynth.sourceforge.net) bendable parts (#75, #79)
 * "Always use patch version when creating release" (`a417ee0`)
+* "Fix setup.py crashing on Linux and on exit." (#84, #86)
