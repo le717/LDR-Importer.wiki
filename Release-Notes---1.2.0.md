@@ -14,3 +14,4 @@ _This document will not be finalized until the release of v1.2.0_
 * Add support for [LSynth](http://lsynth.sourceforge.net) bendable parts (#75, #79)
 * "Always use patch version when creating release" (`a417ee0`)
 * "Fix setup.py crashing on Linux and on exit." (#84, #86)
+* Make `setup.py` Python 2 and 3 compatible (#86)
