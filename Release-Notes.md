@@ -1,3 +1,4 @@
+* [_Release Notes - 1.2.5_](https://github.com/le717/LDR-Importer/wiki/Release-Notes---1.2.5)
 * [Release Notes - 1.2.0](https://github.com/le717/LDR-Importer/wiki/Release-Notes---1.2.0)
 * [Release Notes - 1.1.5](https://github.com/le717/LDR-Importer/wiki/Release-Notes---1.1.5)
 * [Release Notes - 1.1.0](https://github.com/le717/LDR-Importer/wiki/Release-Notes---1.1.0)
