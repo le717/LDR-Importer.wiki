@@ -4,7 +4,7 @@ Before you begin though, you need to read some simple guidelines to help make **
 ## Getting Started ##
 
 1. Start by forking the repository by clicking ![the Fork button.](http://i81.servimg.com/u/f81/16/33/06/11/forkme12.png)
-2. Clone the script onto your computer by running ```git clone https://github.com/yourusername/LDR-Importer.git``` or if you are using a GUI client, however you clone repositories.
+2. Clone the script onto your computer by running `git clone https://github.com/yourusername/LDR-Importer.git` or if you are using a GUI client, however you clone repositories.
 3. Read up on the code and project layout and guidelines below.
 4. Edit away! A list of stuff to do are filed in project [Issues](https://github.com/le717/LDR-Importer/issues). 
 Make a new branch off the branch you want to merge into and commit to it. This way, there will be fewer merge conflicts when you submit a pull request.
@@ -19,10 +19,10 @@ Make a new branch off the branch you want to merge into and commit to it. This w
 * A Travis CI builder is attached to automatically check the script for any errors.
 More documentation on that can be found on the [**Travis CI Builder**](https://github.com/le717/LDR-Importer/wiki/Travis-CI-Builder) page.
 * The [Blender Python API style guidelines](http://www.blender.org/documentation/blender_python_api_2_69_9/info_best_practice.html), which is mainly a small extension of PEP 8.
-* Use double quotes (`" "`) when possible. For multi-line strings, use triple quotes (`''' '''` or `""" """`).
-* Starting with **LDR Importer** v2.0.0 (codenamed _The Next Generation_), function names and variables should try to follow the `camelCase` convention at all times.
-* [`str.format()`](http://docs.python.org/3/library/stdtypes.html#str.format) is the preferred way to join strings.
-It a single line string is more than 79 characters and does not need to be on a second line, use `str.format()` to keep it on one line and wrap the extended string on the next physical line.
+* Use double quotes (`" "`) when possible. For multi-line strings, use triple quotes (`""" """`).
+* Function names and variables should try to follow the `camelCase` convention at all times.
+* [`str.format()`](http://docs.python.org/3/library/stdtypes.html#str.format) is the preferred way to join strings and variables in a single statement.
+    * If a single line string is more than 79 characters and does not need to be on a second line, use `str.format()` to keep it on one line and wrap the extended string on the next physical line.
 It is better than the [% operator](http://docs.python.org/3/tutorial/inputoutput.html#old-string-formatting),
 and using `+` (plus) signs is just bad practice. ;)
 * Always trim white space from the end of lines and blank lines.
