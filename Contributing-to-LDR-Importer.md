@@ -17,7 +17,7 @@ Make a new branch off the branch you want to merge into and commit to it. This w
 * [PEP 8](http://www.python.org/dev/peps/pep-0008/) should be followed at all times. Line length should be followed when possible
 (it is not always feasible to keep lines at 79 characters. You can use the [PEP8 online](http://pep8online.com/) website to check for errors.
 * A Travis CI builder is attached to automatically check the script for any errors.
-More documentation on that can be found on the [**Travis CI Builder**](https://github.com/le717/LDR-Importer/wiki/Travis-CI-Builder) page.
+More documentation on that can be found on the [Travis CI Builder](https://github.com/le717/LDR-Importer/wiki/Travis-CI-Builder) page.
 * The [Blender Python API style guidelines](http://www.blender.org/documentation/blender_python_api_2_69_9/info_best_practice.html), which is mainly a small extension of PEP 8.
 * Use double quotes (`" "`) when possible. For multi-line strings, use triple quotes (`""" """`).
 * Function names and variables should try to follow the `camelCase` convention at all times.
