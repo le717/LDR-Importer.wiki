@@ -16,4 +16,5 @@ _This document will not be finalized until the release of v1.3.0._
 * Fix scale factor in UI to default to `1` instead of a two-place decimal number
 * Fix duplicated materials bug
 * Fix Cycles bug where parts without a defined material were turned yellow
+* Fix various small bugs
 * Tweak solid and transparent material colors
