@@ -8,7 +8,7 @@ _This document will not be finalized until the release of v1.3.0._
 * Add direct colors support
 * Add new Cycles Chrome, Pearlescent, and Rubber materials
 * Add tooltip warning to High and Low Resolution import option
-* Add experimental linked parts import option (default: off) (contributed by @geertdaelemans)
+* Add experimental linked parts import option (default: off) (contributed by [**@geertdaelemans**](https://github.com/geertdaelemans/))
 * Add preferences system to persist import options across Blender launches
 * Remove support for all non-UTF-8 file encodings
 * Tweak solid and transparent material colors
