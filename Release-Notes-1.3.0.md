@@ -1,9 +1,5 @@
-# _This is a draft!_ #
-
-_This document will not be finalized until the release of v1.3.0._
-
 # v1.3.0 #
-### Released ?? ??, 201? ###
+### Released ?? 01, 2016 ###
 
 * Add direct colors support
 * Add new Cycles Chrome, Pearlescent, and Rubber materials
