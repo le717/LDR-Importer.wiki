@@ -1,5 +1,5 @@
 # v1.3.0 #
-### Released ?? 01, 2016 ###
+### Released 26 January, 2016 ###
 
 * Add direct colors support
 * Add new Cycles Chrome, Pearlescent, and Rubber materials
