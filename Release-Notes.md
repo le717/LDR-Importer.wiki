@@ -1,3 +1,5 @@
+A directory of release notes for all versions.
+
 * [1.4.0](https://github.com/le717/LDR-Importer/wiki/Release-Notes-1.4.0)
 * [1.3.2](https://github.com/le717/LDR-Importer/wiki/Release-Notes-1.3.2)
 * [1.3.1](https://github.com/le717/LDR-Importer/wiki/Release-Notes-1.3.1)
