@@ -4,7 +4,7 @@
 * Add new module to manage generated Blender materials
 * Add new modules for some existing import options
 * Make Model Cleanup and uniform gaps options process individual models
-* Better sort import options
+* Sort import options in UI
 * Improve logic to generate or reuse existing materials
 * Change Model Cleanup import option to checkbox\*
 * Stop storing LDraw colors and Blender materials together
