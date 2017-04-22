@@ -1,5 +1,5 @@
 # 1.4.0 #
-### Released ?? April, 2017 ###
+### Released 22 April, 2017 ###
 
 * Add new module to manage generated Blender materials
 * Add new modules for some existing import options
